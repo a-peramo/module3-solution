@@ -1,0 +1,46 @@
+/* Custom styles for module 3 solution */
+
+/* Tall section styles */
+.tall-section {
+  background-color: #f8f8e5; /* Light background to distinguish */
+  min-height: 1000px;
+  padding: 30px 15px;
+  margin-bottom: 30px;
+  border-radius: 5px;
+  box-shadow: 0 1px 8px rgba(0,0,0,0.06);
+}
+
+/* Mobile dropdown full width and colored background */
+@media (max-width: 767px) {
+  .navbar-collapse {
+    background-color: #e9ecef !important; /* Slightly darker background */
+    /* Make sure it stretches full width */
+    left: 0;
+    right: 0;
+  }
+  .navbar-nav > li > a {
+    font-size: 18px;
+    font-weight: 500;
+    color: #333;
+  }
+}
+
+/* Remove extraneous margin under navbar on mobile */
+@media (max-width: 767px) {
+  body .navbar {
+    margin-bottom: 0;
+  }
+}
+
+/* Responsive heading spacing */
+h1.text-center {
+  margin-top: 35px;
+  margin-bottom: 30px;
+}
+
+/* Optional: Style navbar brand on mobile for better spacing */
+@media (max-width: 767px) {
+  .navbar-brand {
+    padding-left: 18px;
+  }
+}
